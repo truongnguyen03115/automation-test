@@ -1,0 +1,13 @@
+{
+    "api_url": "https://jsonplaceholder.typicode.com",
+    "url_shopee": "https://shopee.vn",
+    "credentials": {
+        "username_shopee": "0848929193",
+        "password_shopee": "Truong012210"
+    },
+    "timeout": {
+        "implicit_wait": 10
+    },
+    "headless": false
+    
+}
